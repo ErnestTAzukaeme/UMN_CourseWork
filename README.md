@@ -1,0 +1,1 @@
+This repository contains all of the code I have written during my time at the University of Minnesota, including both individual assignments and collaborative projects. It serves as a central archive of my coursework, programming work, and project development across multiple classes.
